@@ -1,0 +1,51 @@
+{
+  "name": "playwright-bdd-framework",
+  "version": "1.0.0",
+  "description": "Playwright + Cucumber + TypeScript Automation Framework",
+  "scripts": {
+    "test": "cucumber-js",
+
+    "test:stage": "ENV=stage cucumber-js",
+    "test:prod": "ENV=prod cucumber-js",
+
+    "test:chrome": "BROWSER=chromium cucumber-js",
+    "test:firefox": "BROWSER=firefox cucumber-js",
+    "test:webkit": "BROWSER=webkit cucumber-js",
+
+    "test:headless": "HEADLESS=true cucumber-js",
+
+    "test:stage:chrome": "ENV=stage BROWSER=chromium cucumber-js",
+    "test:prod:firefox": "ENV=prod BROWSER=firefox cucumber-js",
+
+    "test:parallel": "cucumber-js --parallel 4",
+
+    "test:ci": "ENV=prod BROWSER=chromium HEADLESS=true cucumber-js",
+
+    "run:stage:trace": "ENV=stage HEADLESS=false TRACE=true cucumber-js",
+    "run:prod:trace": "ENV=prod HEADLESS=false TRACE=true cucumber-js",
+
+    "run:stage:trace:win": "set ENV=stage && set HEADLESS=false && set TRACE=true && cucumber-js",
+    "run:prod:trace:win": "set ENV=prod && set HEADLESS=false && set TRACE=true && cucumber-js",
+    "run:login:prod": "set ENV=prod && set HEADLESS=false && set TRACE=true && npx cucumber-js --tags \"@login or @register\"",
+
+
+
+
+    "win:stage": "set ENV=stage && cucumber-js",
+    "win:prod": "set ENV=prod && cucumber-js",
+    "win:chrome": "set BROWSER=chromium && cucumber-js",
+    "win:firefox": "set BROWSER=firefox && cucumber-js",
+    "win:webkit": "set BROWSER=webkit && cucumber-js",
+    "win:ci": "set ENV=prod && set BROWSER=chromium && set HEADLESS=true && cucumber-js"
+
+
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.2.0",
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^24.10.1",
+    "playwright": "^1.57.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

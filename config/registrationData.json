@@ -1,0 +1,12 @@
+{
+  "firstName": "John",
+  "lastName": "Doe",
+  "address": "123 Main Street",
+  "city": "New York",
+  "state": "NY",
+  "zipCode": "10001",
+  "phone": "9876543210",
+  "ssn": "12345",
+  "password": "pass123",
+  "confirmPassword": "pass123"
+}
